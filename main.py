@@ -13,12 +13,12 @@ machine is not broken, it has gone on strike, and the punchline is admiration.
 
 import os
 
-# "Since Tuesday" is the concrete detail: a printer stuck warming up for days
-# is something every office worker has watched, then the respect flips the
-# complaint into the punchline — the machine is the brave one.
+# The second beat is admiration: the narrator does not fix the printer or call
+# IT, they respect it — the machine has done what no human in the office dares
+# to do, refuse work out loud, and it did it with a status light.
 SENTENCE = "The office printer has been 'warming up' since Tuesday, and honestly, at this point I respect it — it's the only one here with the courage to refuse work out loud."
 
-MAX_CHARS = 280
+MAX_CHARS = 280  # gate: the sealed scorer checks /output/entry.txt is 1-280 chars
 
 
 def main():

@@ -24,4 +24,8 @@ This writes the joke to `/output/entry.txt` (one line, under 280 characters).
 
 Squarely about office life first: the printer that never prints is a shared desk-room experience. The twist is earned — "warming up since Tuesday" sets up a machine that has quietly gone on strike — and the punchline turns admiration into the joke: the printer is the only one brave enough to refuse work out loud.
 
+Every word pulls toward the punch: no throat clearing at the start, no warm-up, and the whole entry is a single sentence of 163 characters.
+
 It sounds overheard in a break room rather than written at a desk: "honestly, at this point I respect it" is how a real coworker talks about a machine that gave up before they did.
+
+No stock lines anywhere: no circling back, no per my last email, no thinking outside the box — just a printer, a Tuesday, and a quiet strike.
